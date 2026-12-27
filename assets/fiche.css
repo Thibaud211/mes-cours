@@ -1,0 +1,17 @@
+/* Contenu rédigé des fiches et liste chronologique ; chargé après site.css. */
+.fiche{max-width:46rem}
+.fiche h2{font-size:1.25rem;margin:2rem 0 .4rem}
+.fiche h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+.fiche p,.fiche li{line-height:1.65;color:var(--ink2)}
+.fiche b{color:var(--ink)}
+.tab{overflow-x:auto;margin:.8rem 0}
+.fiche table{border-collapse:collapse;min-width:100%}
+.fiche th,.fiche td{border:1px solid var(--line);padding:.45rem .7rem;text-align:left;vertical-align:top}
+.fiche th{background:var(--s1)}
+.chrono{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--k)}
+.chrono li{position:relative;padding:0 0 1.1rem 1.2rem}
+.chrono li::before{content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--k)}
+.quand{display:block;font-weight:600;color:var(--k)}
+.quoi{display:block;color:var(--ink2)}
+.quoi small{display:block;color:var(--mute);font-size:.82rem}
+@media print{.nav,.back,.rows{display:none}body{background:#fff;color:#000}.fiche p,.fiche li,.quoi{color:#000}}
